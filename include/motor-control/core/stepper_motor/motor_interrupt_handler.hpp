@@ -649,7 +649,7 @@ class MotorInterruptHandler {
      * the velocity is nonzero.
      */
     auto is_moving() -> bool {
-        return has_active_move() && buffered_move.velocity != 0;
+        return has_active_move();
     }
 
   protected:
