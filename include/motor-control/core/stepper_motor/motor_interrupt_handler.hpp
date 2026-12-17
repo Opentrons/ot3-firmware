@@ -291,12 +291,15 @@ class MotorInterruptHandler {
                 if (has_move_messages()) {
                     update_move();
                     if (buffered_move.velocity == 0) {
-                        // When we have an idle move queued after an active move, we do not reset
-                        // the stallchecker after the active move. This can lead to a condition
-                        // where the stallchecker ideal position window has not shifted and the current
-                        // position is right next to a stall position and momentum can move and cause a
-                        // false stall or a position unknown error.
-                        stall_checker.reset_itr_counts(hardware.get_step_tracker());
+                        // When we have an idle move queued after an active
+                        // move, we do not reset the stallchecker after the
+                        // active move. This can lead to a condition where the
+                        // stallchecker ideal position window has not shifted
+                        // and the current position is right next to a stall
+                        // position and momentum can move and cause a false
+                        // stall or a position unknown error.
+                        stall_checker.reset_itr_counts(
+                            hardware.get_step_tracker());
                     }
                     if (can_step() && tick()) {
                         return true;
