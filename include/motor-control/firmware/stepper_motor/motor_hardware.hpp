@@ -85,4 +85,4 @@ class MotorHardware : public StepperMotorHardwareIface {
     static constexpr uint32_t ENCODER_OVERFLOW_PULSES_BIT = 0x1 << 31;
 };
 
-};  // namespace motor_hardware
+}  // namespace motor_hardware

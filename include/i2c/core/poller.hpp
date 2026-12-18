@@ -315,5 +315,5 @@ class Poller {
   private:
     QueueType* queue{nullptr};
 };
-};  // namespace poller
-};  // namespace i2c
+}  // namespace poller
+}  // namespace i2c

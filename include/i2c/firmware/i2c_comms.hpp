@@ -35,5 +35,5 @@ class I2C : public I2CBase {
   private:
     HAL_I2C_HANDLE handle = nullptr;
 };
-};  // namespace hardware
-};  // namespace i2c
+}  // namespace hardware
+}  // namespace i2c

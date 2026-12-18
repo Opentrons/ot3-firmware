@@ -31,7 +31,7 @@ namespace uv_task_messages {
 using TaskMessage = std::variant<std::monostate, GPIOInterruptChanged,
                                  can::messages::GetHepaUVStateRequest,
                                  can::messages::SetHepaUVStateRequest>;
-};  // namespace uv_task_messages
+}  // namespace uv_task_messages
 
 namespace led_control_task_messages {
 

@@ -91,6 +91,6 @@ class I2CTask {
   private:
     QueueType &queue;
 };
-};  // namespace tasks
+}  // namespace tasks
 
 }  // namespace i2c

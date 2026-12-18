@@ -48,24 +48,24 @@
       "inherits": "configuration-ok"
     },
     {
-      "name": "host-gcc10",
+      "name": "host-gcc12",
       "inherits": [
         "host",
         "configuration-ok"
       ],
       "displayName": "STM32 module host builds forcing g++",
       "cacheVariables": {
-        "CMAKE_C_COMPILER": "gcc-10",
-        "CMAKE_CXX_COMPILER": "g++-10"
+        "CMAKE_C_COMPILER": "gcc-12",
+        "CMAKE_CXX_COMPILER": "g++-12"
       }
     },
     {
-      "name": "host-gcc10-python",
+      "name": "host-gcc12-python",
       "inherits": [
-        "host-gcc10",
+        "host-gcc12",
         "configuration-ok"
       ],
-      "displayName": "STM32 firmware host builds with gcc10 and python"
+      "displayName": "STM32 firmware host builds with gcc12 and python"
     }
   ],
   "buildPresets": [
@@ -245,10 +245,10 @@
       ]
     },
     {
-      "name": "simulators-gcc10",
-      "displayName": "simulators gcc10",
-      "description": "build the simulators using gcc10 (osx)",
-      "configurePreset": "host-gcc10",
+      "name": "simulators-gcc12",
+      "displayName": "simulators gcc12",
+      "description": "build the simulators using gcc12 (osx)",
+      "configurePreset": "host-gcc12",
       "jobs": 4,
       "targets": [
         "state-manager-setup",

@@ -159,4 +159,4 @@ class PipetteInfoMessageHandler : eeprom::accessor::ReadListener {
         return dc;
     }
 };
-};  // namespace pipette_info
+}  // namespace pipette_info

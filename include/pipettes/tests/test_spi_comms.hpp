@@ -14,4 +14,4 @@ class TestSpi {
     }
 };
 
-};  // namespace test_spi
+}  // namespace test_spi

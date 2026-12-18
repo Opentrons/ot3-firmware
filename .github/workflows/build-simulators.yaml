@@ -51,7 +51,7 @@ jobs:
           cache-version: ${{ secrets.CACHE_VERSION }}
 
       - name: Configure
-        run: cmake --preset=host-gcc10 .
+        run: cmake --preset=host-gcc12 .
 
       - name: setup state manager
         run: cmake --build ./build-host --target state-manager-setup

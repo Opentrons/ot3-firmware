@@ -45,4 +45,4 @@ class MockTimer {
     bool running = false;
 };
 
-};  // namespace test_mocks
+}  // namespace test_mocks

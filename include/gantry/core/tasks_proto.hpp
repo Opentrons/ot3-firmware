@@ -76,5 +76,5 @@ struct AllTask {
  */
 [[nodiscard]] auto get_tasks() -> AllTask&;
 
-};  // namespace tasks
-};  // namespace gantry
+}  // namespace tasks
+}  // namespace gantry
