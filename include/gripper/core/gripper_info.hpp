@@ -158,4 +158,4 @@ class GripperInfoMessageHandler : eeprom::accessor::ReadListener {
         return dc;
     }
 };
-};  // namespace gripper_info
+}  // namespace gripper_info

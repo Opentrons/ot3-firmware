@@ -35,4 +35,4 @@ auto parse_state_manager_response(Input begin, Limit &end) -> RT {
     return RT(msg_value == '1' ? SyncPinState::HIGH : SyncPinState::LOW);
 }
 
-};  // namespace state_manager_parser
+}  // namespace state_manager_parser

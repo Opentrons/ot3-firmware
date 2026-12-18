@@ -193,5 +193,5 @@ struct SensorHardwareContainer {
     SensorHardwareBase& secondary;
 };
 
-};  // namespace hardware
-};  // namespace sensors
+}  // namespace hardware
+}  // namespace sensors

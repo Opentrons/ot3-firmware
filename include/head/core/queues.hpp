@@ -98,4 +98,4 @@ struct MotorQueueClient : can::message_writer::MessageWriter {
  */
 [[nodiscard]] auto get_queue_client() -> HeadQueueClient&;
 
-};  // namespace head_tasks
+}  // namespace head_tasks

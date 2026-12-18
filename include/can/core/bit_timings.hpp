@@ -162,5 +162,5 @@ concept BitTimingSpec =
     std::is_same_v<std::remove_cvref_t<decltype(BT::max_sync_jump_width)>,
                    uint8_t>;
 
-};  // namespace bit_timings
-};  // namespace can
+}  // namespace bit_timings
+}  // namespace can

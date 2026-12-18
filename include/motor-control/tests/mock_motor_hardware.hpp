@@ -79,4 +79,4 @@ class MockMotorHardware : public motor_hardware::StepperMotorHardwareIface {
                 .length = usage_storage_task::distance_data_usage_len}}};
 };
 
-};  // namespace test_mocks
+}  // namespace test_mocks

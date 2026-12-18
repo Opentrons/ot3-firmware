@@ -58,4 +58,4 @@ class BrushedMotorDriver : public BrushedMotorDriverIface {
     uint32_t current_duty_cycle = 0;
 };
 
-};  // namespace brushed_motor_driver
+}  // namespace brushed_motor_driver

@@ -271,5 +271,5 @@ template <template <class> class QueueImpl, timer::Timer TimerImpl,
 using ContinuousPollManager =
     PollManager<ContinuousPoll, QueueImpl, TimerImpl, OwnQueueType>;
 
-};  // namespace poller_impl
-};  // namespace i2c
+}  // namespace poller_impl
+}  // namespace i2c

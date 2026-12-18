@@ -45,4 +45,4 @@ class MockSensorHardware : public sensors::hardware::SensorHardwareBase {
     uint32_t sync_set_calls = 0;
     uint32_t sync_reset_calls = 0;
 };
-};  // namespace test_mocks
+}  // namespace test_mocks

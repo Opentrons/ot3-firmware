@@ -207,5 +207,5 @@ struct HDC3020RegisterMap {
 using RegisterSerializedType = uint32_t;
 // Type definition to allow type aliasing for pointer dereferencing
 using RegisterSerializedTypeA = __attribute__((__may_alias__)) uint32_t;
-};  // namespace hdc3020
-};  // namespace sensors
+}  // namespace hdc3020
+}  // namespace sensors

@@ -74,5 +74,5 @@ struct VariantCat<std::variant<VariantAContents...>,
     using type = std::variant<VariantAContents..., VariantBContents...>;
 };
 
-};  // namespace utils
-};  // namespace ot_utils
+}  // namespace utils
+}  // namespace ot_utils

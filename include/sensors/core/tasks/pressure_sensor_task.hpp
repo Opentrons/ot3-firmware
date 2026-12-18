@@ -247,5 +247,5 @@ class PressureSensorTask {
     can::ids::SensorId sensor_id;
     uint16_t key;
 };
-};  // namespace tasks
-};  // namespace sensors
+}  // namespace tasks
+}  // namespace sensors

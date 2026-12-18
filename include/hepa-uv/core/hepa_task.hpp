@@ -167,4 +167,4 @@ concept TaskClient = requires(Client client, const TaskMessage &m) {
     {client.send_hepa_message(m)};
 };
 
-};  // namespace hepa_task
+}  // namespace hepa_task

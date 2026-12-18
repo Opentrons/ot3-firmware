@@ -270,4 +270,4 @@ concept TaskClient = requires(Client client, const TaskMessage &m) {
     {client.send_uv_message(m)};
 };
 
-};  // namespace uv_task
+}  // namespace uv_task

@@ -50,5 +50,5 @@ template <typename Client>
 concept GearTaskClient = requires(Client client, const GearTaskMessage& m) {
     {client.send_motor_driver_queue(m)};
 };
-};  // namespace tasks
-};  // namespace tmc
+}  // namespace tasks
+}  // namespace tmc

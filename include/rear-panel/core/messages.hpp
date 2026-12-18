@@ -824,5 +824,5 @@ using Parser = binary_parse::Parser<
     EstopButtonPresentRequest, WriteEEPromRequest, ReadEEPromRequest,
     EstopStateRequest, SyncStateRequest>;
 
-};  // namespace messages
-};  // namespace rearpanel
+}  // namespace messages
+}  // namespace rearpanel

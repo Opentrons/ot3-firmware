@@ -7,4 +7,4 @@ inline auto decide_id(bool reading) -> can::ids::NodeId {
                    : can::ids::NodeId::pipette_right;
 }
 
-};  // namespace pipette_mounts
+}  // namespace pipette_mounts

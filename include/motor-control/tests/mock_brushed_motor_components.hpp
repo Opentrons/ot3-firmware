@@ -188,4 +188,4 @@ struct MockBrushedMotionController {
     BrushedMotorErrorTolerance& error_config;
 };
 
-};  // namespace test_mocks
+}  // namespace test_mocks
