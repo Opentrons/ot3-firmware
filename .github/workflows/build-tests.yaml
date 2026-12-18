@@ -39,7 +39,7 @@ jobs:
           cache-version: ${{ secrets.CACHE_VERSION }}
 
       - name: Configure
-        run: cmake --preset=host-gcc10 .
+        run: cmake --preset=host-gcc12 .
 
       - name: Test
         run: cmake --build ./build-host --target build-and-test
