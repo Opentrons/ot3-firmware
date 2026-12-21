@@ -17,4 +17,4 @@ concept Timer = requires(TimerType tt, Callback cb) {
     {tt.stop()};
     {TimerType("hello", std::move(cb), static_cast<uint32_t>(0))};
 };
-};  // namespace timer
+}  // namespace timer

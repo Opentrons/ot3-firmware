@@ -151,6 +151,6 @@ class EnvironmentSensorTask {
     QueueType &queue;
     can::ids::SensorId sensor_id;
 };
-};  // namespace tasks
+}  // namespace tasks
 
-};  // namespace sensors
+}  // namespace sensors

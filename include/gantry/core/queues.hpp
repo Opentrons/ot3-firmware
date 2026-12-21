@@ -67,5 +67,5 @@ struct QueueClient : can::message_writer::MessageWriter {
  * @return
  */
 [[nodiscard]] auto get_queues() -> QueueClient&;
-};  // namespace queues
-};  // namespace gantry
+}  // namespace queues
+}  // namespace gantry

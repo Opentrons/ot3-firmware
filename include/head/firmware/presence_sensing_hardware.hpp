@@ -23,4 +23,4 @@ class PresenceSensingHardware : public PresenceSensingDriver {
     gpio::PinConfig right_mount;
     gpio::PinConfig gripper_mount;
 };
-};  // namespace presence_sensing_driver
+}  // namespace presence_sensing_driver

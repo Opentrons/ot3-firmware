@@ -13,4 +13,4 @@ auto set(const PinConfig& pc) -> void;
 auto reset(const PinConfig& pc) -> void;
 auto is_set(const PinConfig& pc) -> bool;
 
-};  // namespace gpio
+}  // namespace gpio

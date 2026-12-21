@@ -10,5 +10,5 @@ template <typename Reg>
 concept ReadableRegister = requires() {
     {Reg::readable};
 };
-};  // namespace registers
-};  // namespace sensors
+}  // namespace registers
+}  // namespace sensors

@@ -23,4 +23,4 @@ class FDC1004 : public I2CRegisterMap<uint8_t, uint16_t> {
                 fdc1004_utils::DEVICE_ID}}) {}
 };
 
-};  // namespace fdc1004_simulator
+}  // namespace fdc1004_simulator

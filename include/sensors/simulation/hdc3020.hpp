@@ -40,4 +40,4 @@ class HDC3020 : public I2CRegisterMap<uint8_t, uint64_t> {
         return true;
     }
 };
-};  // namespace hdc3020_simulator
+}  // namespace hdc3020_simulator

@@ -22,4 +22,4 @@ class MockADCChannel
     auto get_reading() -> uint16_t override final { return _value; }
     uint16_t _value;
 };
-};  // namespace adc
+}  // namespace adc

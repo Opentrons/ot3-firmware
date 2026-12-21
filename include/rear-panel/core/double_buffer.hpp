@@ -46,4 +46,4 @@ class DoubleBuffer {
     Buffer* _committed;
     Buffer* _accessible;
 };
-};  // namespace double_buffer
+}  // namespace double_buffer

@@ -110,4 +110,4 @@ class BrushedMotorHardware : public BrushedMotorHardwareIface {
     BrushedMotorState motor_state = BrushedMotorState::UNHOMED;
 };
 
-};  // namespace motor_hardware
+}  // namespace motor_hardware

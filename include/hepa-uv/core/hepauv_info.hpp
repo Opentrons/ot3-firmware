@@ -127,4 +127,4 @@ class HepaUVInfoMessageHandler : eeprom::accessor::ReadListener {
         return dc;
     }
 };
-};  // namespace hepauv_info
+}  // namespace hepauv_info

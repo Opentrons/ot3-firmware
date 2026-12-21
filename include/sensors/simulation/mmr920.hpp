@@ -23,4 +23,4 @@ class MMR920 : public I2CRegisterMap<uint8_t, uint32_t> {
                 3200}}) {}
 };
 
-};  // namespace mmr920_simulator
+}  // namespace mmr920_simulator

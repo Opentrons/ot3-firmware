@@ -35,4 +35,4 @@ class MockSensorHardware : public sensors::hardware::SensorHardwareBase {
   private:
     StateManagerHandle _state_manager = nullptr;
 };
-};  // namespace sim_mocks
+}  // namespace sim_mocks

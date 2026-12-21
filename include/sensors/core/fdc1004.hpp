@@ -469,7 +469,7 @@ using RegisterSerializedType = uint16_t;
 // Type definition to allow type aliasing for pointer dereferencing
 using RegisterSerializedTypeA = __attribute__((__may_alias__)) uint16_t;
 
-};  // namespace fdc1004
+}  // namespace fdc1004
 
 namespace fdc1004_utils {
 constexpr uint16_t DEVICE_ID = 0x1004;
@@ -576,4 +576,4 @@ inline auto measurement_ready(fdc1004::FDCConf &fdc,
 }
 
 }  // namespace fdc1004_utils
-};  // namespace sensors
+}  // namespace sensors

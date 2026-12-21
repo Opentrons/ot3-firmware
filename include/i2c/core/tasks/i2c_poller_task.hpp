@@ -117,5 +117,5 @@ class I2CPollerTask {
   private:
     QueueType &queue;
 };
-};  // namespace tasks
+}  // namespace tasks
 }  // namespace i2c

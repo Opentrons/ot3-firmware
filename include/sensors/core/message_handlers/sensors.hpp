@@ -114,5 +114,5 @@ class SensorHandler {
         }
     }
 };
-};  // namespace handlers
-};  // namespace sensors
+}  // namespace handlers
+}  // namespace sensors
